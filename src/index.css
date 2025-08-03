@@ -11,3 +11,19 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+.hover-bg-light:hover {
+  background-color: #f8f9fa;
+  transition: background-color 0.2s;
+}
+
+.card.border-primary {
+  border-width: 2px;
+}
+.card.shadow {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.badge.bg-primary {
+  font-size: 0.9rem;
+}
+
